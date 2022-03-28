@@ -15,8 +15,12 @@
         {{ end }}
         <li class="menu-list-item menu-list-social">
             {{ if .Site.Params.twitter }}
-                <a class="nav-social" target="_blank" href="https://twitter.com/{{ .Site.Params.twitter }}"
-                   title="{{ .Site.Title }} en Twitter"><i class="fab fa-twitter"></i></a>
+              <a class="nav-social" target="_blank" href="https://twitter.com/{{ .Site.Params.twitter }}"
+                 title="{{ .Site.Title }} en Twitter"><i class="fab fa-twitter"></i></a>
+            {{ end }}
+            {{ if .Site.Params.linkedin}}
+              <a class="nav-social" target="_blank" href="https://linkedin.com/{{ .Site.Params.linkedin }}"
+                 title="{{ .Site.Title }} en LinkedIn"><i class="fab fa-linkedin-in"></i></a>
             {{ end }}
             {{ if .Site.Params.telegram }}
                 <a class="nav-social" target="_blank" href="https://t.me/{{ .Site.Params.telegram }}"
