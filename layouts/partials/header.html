@@ -192,6 +192,10 @@
                 <a class="nav-social" target="_blank" href="https://twitter.com/{{ .Site.Params.twitter }}"
                    title="{{ .Site.Title }} en Twitter"><i class="fab fa-twitter"></i></a>
               {{ end }}
+              {{ if .Site.Params.mastodon }}
+                <a class="nav-social" target="_blank" href="{{ .Site.Params.mastodon }}"
+                   title="{{ .Site.Title }} en Mastodon"><i class="fab fa-mastodon"></i></a>
+              {{ end }}
               {{ if .Site.Params.linkedin}}
                 <a class="nav-social" target="_blank" href="https://linkedin.com/{{ .Site.Params.linkedin }}"
                    title="{{ .Site.Title }} en LinkedIn"><i class="fab fa-linkedin-in"></i></a>
