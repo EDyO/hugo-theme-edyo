@@ -38,9 +38,7 @@
 
         <title>{{ if ne .Permalink "/" }} {{ .Title }} &middot; {{ end }} {{ .Site.Title }}</title>
 
-        <script defer src="//use.fontawesome.com/releases/v5.0.13/js/solid.js" integrity="sha384-tzzSw1/Vo+0N5UhStP3bvwWPq+uvzCMfrN1fEFe+xBmv1C/AtVX5K0uZtmcHitFZ" crossorigin="anonymous"></script>
-        <script defer src="//use.fontawesome.com/releases/v5.0.13/js/brands.js" integrity="sha384-G/XjSSGjG98ANkPn82CYar6ZFqo7iCeZwVZIbNWhAmvCF2l+9b5S21K4udM7TGNu" crossorigin="anonymous"></script>
-        <script defer src="//use.fontawesome.com/releases/v5.0.13/js/fontawesome.js" integrity="sha384-6OIrr52G08NpOFSZdxxz1xdNSndlD4vdcf/q2myIUVO0VsqaGHJsB0RaBE01VTOY" crossorigin="anonymous"></script>
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js" integrity="sha512-b+nQTCdtTBIRIbraqNEwsjB6UvL3UEMkXnhzd8awtCYh0Kcsjl9uEgwVFVbhoj3uu1DO1ZMacNvLoyJJiNfcvg==" crossorigin="anonymous"></script>
 
         <link rel="preload" href="/js/main.js" as="script" />
         <link rel="preload" href="/css/main.css" as="style" />
@@ -192,6 +190,14 @@
               </a>
             </div>
             <div id="main-menu" class="nav-menu">
+              {{ if .Site.Params.youtube }}
+                <a class="nav-social" target="_blank" href="https://www.youtube.com/@{{ .Site.Params.youtube }}"
+                  title="{{ .Site.Title }} en YouTube"><i class="fab fa-youtube"></i></a>
+              {{ end }}
+              {{ if .Site.Params.x }}
+                <a class="nav-social" target="_blank" href="https://x.com/{{ .Site.Params.x }}"
+                  title="{{ .Site.Title }} en X"><i class="fab fa-x-twitter"></i></a>
+              {{ end }}
               {{ if .Site.Params.twitter }}
                 <a class="nav-social" target="_blank" href="https://twitter.com/{{ .Site.Params.twitter }}"
                    title="{{ .Site.Title }} en Twitter"><i class="fab fa-twitter"></i></a>
